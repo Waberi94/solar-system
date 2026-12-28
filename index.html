@@ -1,0 +1,27 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#07080b" />
+    <link rel="icon" href="/planet.svg" />
+    <meta
+      name="description"
+      content="Explore the Sun, planets, Pluto and 28 moons in 3D. Compare their sizes, look inside each world and watch NASA mission footage."
+    />
+    <title>Solar System</title>
+  </head>
+  <body>
+    <canvas aria-label="Interactive three-dimensional solar system"></canvas>
+    <header><a href="#/">Solar System</a><a href="#/moons">Moons</a></header>
+    <main id="content">
+      <h1 tabindex="-1"></h1>
+      <article></article>
+    </main>
+    <div id="labels"></div>
+    <small>Sizes and distances are compressed to fit</small>
+    <div id="status" role="status">Loading the solar system…</div>
+    <nav aria-label="Worlds"></nav>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

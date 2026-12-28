@@ -1,0 +1,112 @@
+export const sourceTitles = {
+  'https://science.nasa.gov/sun/facts/': 'Sun: Facts',
+  'https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html': 'Sun Fact Sheet',
+  'https://science.nasa.gov/mission/parker-solar-probe/': 'Parker Solar Probe',
+  'https://science.nasa.gov/mission/sdo/': 'SDO',
+  'https://science.nasa.gov/mercury/facts/': 'Mercury: Facts',
+  'https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html': 'Mercury Fact Sheet',
+  'https://spaceplace.nasa.gov/how-many-moons/en/': 'How many moons does each planet have?',
+  'https://science.nasa.gov/mission/bepicolombo/': 'BepiColombo',
+  'https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury':
+    "Latest updates: BepiColombo's arrival at Mercury",
+  'https://science.nasa.gov/venus/facts/': 'Venus: Facts',
+  'https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html': 'Venus Fact Sheet',
+  'https://science.nasa.gov/mission/magellan/': 'Magellan',
+  'https://ntrs.nasa.gov/api/citations/19840024333/downloads/19840024333.pdf#page=23':
+    'Spacecraft missions to Venus',
+  'https://science.nasa.gov/earth/facts/': 'Facts About Earth',
+  'https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html': 'Earth Fact Sheet',
+  'https://science.nasa.gov/solar-system/temperatures-across-our-solar-system/':
+    'Temperatures Across Our Solar System',
+  'https://science.nasa.gov/mission/landsat-1/': 'Landsat 1',
+  'https://science.nasa.gov/mission/terra/': 'Terra',
+  'https://science.nasa.gov/mars/facts/': 'Mars: Facts',
+  'https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html': 'Mars Fact Sheet',
+  'https://science.nasa.gov/mission/viking/viking-50-years-on-mars/': 'Viking: 50 Years on Mars',
+  'https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/':
+    'NASA’s Mars Rovers Close Out Year of Records, New Science ',
+  'https://www.nasa.gov/news-release/nasa-says-farewell-to-maven-mars-mission-hosts-media-call-today-/':
+    'NASA Says Farewell to MAVEN Mars Mission, Hosts Media Call Today',
+  'https://science.nasa.gov/mission/insight/': 'InSight Lander',
+  'https://science.nasa.gov/jupiter/facts/': 'Jupiter Facts',
+  'https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html': 'Jupiter Fact Sheet',
+  'https://science.nasa.gov/mission/juno/': 'Juno',
+  'https://science.nasa.gov/mission/galileo/': 'Galileo',
+  'https://www.esa.int/articles/about-us/directorates/science/juice/successful-earth-flyby-improves-juice-s-course-to-jupiter':
+    'Successful Earth flyby improves Juice’s course to Jupiter',
+  'https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/':
+    'NASA’s Europa Clipper Successfully Completes Earth Gravity Assist',
+  'https://science.nasa.gov/saturn/facts/': 'Saturn: Facts',
+  'https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturnfact.html': 'Saturn Fact Sheet',
+  'https://science.nasa.gov/mission/cassini/': 'Cassini-Huygens',
+  'https://science.nasa.gov/mission/cassini/science/rings/': 'Rings',
+  'https://science.nasa.gov/missions/dragonfly/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/':
+    'NASA’s Dragonfly Gears Up to Probe Titan, Element by Element',
+  'https://science.nasa.gov/uranus/facts/': 'Uranus: Facts',
+  'https://nssdc.gsfc.nasa.gov/planetary/factsheet/uranusfact.html': 'Uranus Fact Sheet',
+  'https://science.nasa.gov/mission/voyager/voyager-2/':
+    'Voyager 2: First To Visit All Four Giants — NASA Science',
+  'https://ntrs.nasa.gov/citations/20260004996': 'Uranus Orbiter and Probe concept update',
+  'https://science.nasa.gov/asset/webb/uranus-nircam-image/': 'Uranus through Webb’s infrared camera',
+  'https://science.nasa.gov/neptune/facts/': 'Neptune: Facts',
+  'https://nssdc.gsfc.nasa.gov/planetary/factsheet/neptunefact.html': 'Neptune Fact Sheet',
+  'https://science.nasa.gov/missions/hubble/hubble-tracks-the-lifecycle-of-giant-storms-on-neptune/':
+    'Hubble tracks storms on Neptune',
+  'https://science.nasa.gov/missions/webb/new-webb-image-captures-clearest-view-of-neptunes-rings-in-decades/':
+    'Neptune’s rings in Webb images',
+  'https://science.nasa.gov/dwarf-planets/pluto/facts/': 'Pluto: Facts',
+  'https://nssdc.gsfc.nasa.gov/planetary/factsheet/plutofact.html': 'Pluto Fact Sheet',
+  'https://science.nasa.gov/mission/new-horizons/': 'New Horizons',
+  'https://science.nasa.gov/dwarf-planets/pluto/moons/': 'Pluto Moons',
+  'https://science.nasa.gov/moon/facts/': 'Moon Facts',
+  'https://ssd.jpl.nasa.gov/sats/phys_par/': 'Planetary Satellite Physical Parameters',
+  'https://ssd.jpl.nasa.gov/sats/elem/': 'Planetary Satellite Mean Elements',
+  'https://www.nasa.gov/mission/artemis-ii/': 'Artemis II: NASA’s First Crewed Lunar Flyby in 50 Years',
+  'https://www.nasa.gov/missions/apollo/apollo-11/apollo-11-mission-overview/':
+    'Apollo 11 Mission Overview',
+  'https://science.nasa.gov/mars/moons/phobos/': 'Phobos',
+  'https://science.nasa.gov/mars/moons/deimos/': 'Deimos',
+  'https://science.nasa.gov/jupiter/jupiter-moons/amalthea/': 'Amalthea',
+  'https://science.nasa.gov/jupiter/jupiter-moons/io/facts/': 'Io: Facts',
+  'https://science.nasa.gov/jupiter/jupiter-moons/europa/': 'Europa',
+  'https://science.nasa.gov/blogs/europa-clipper/2024/10/14/nasas-europa-clipper-mission-investigating-an-ocean-world-2/':
+    'NASA’s Europa Clipper Mission: Investigating an ‘Ocean World’',
+  'https://science.nasa.gov/jupiter/jupiter-moons/ganymede/facts/': 'Ganymede: Facts',
+  'https://science.nasa.gov/jupiter/jupiter-moons/callisto/facts/': 'Callisto facts',
+  'https://science.nasa.gov/saturn/moons/mimas/': 'Mimas',
+  'https://science.nasa.gov/photojournal/bizarre-temperatures-on-mimas/':
+    'Bizarre temperatures on Mimas',
+  'https://science.nasa.gov/saturn/moons/': 'Saturn Moons',
+  'https://science.nasa.gov/saturn/moons/enceladus/': 'Enceladus',
+  'https://science.nasa.gov/saturn/moons/tethys/': 'Tethys',
+  'https://science.nasa.gov/saturn/moons/dione/': 'Dione',
+  'https://science.nasa.gov/saturn/moons/rhea/': 'Rhea',
+  'https://science.nasa.gov/saturn/moons/titan/': 'Titan',
+  'https://www.nasa.gov/missions/cassini/nasa-study-suggests-saturns-moon-titan-may-not-have-global-ocean/':
+    'NASA Study Suggests Saturn’s Moon Titan May Not Have Global Ocean',
+  'https://science.nasa.gov/photojournal/titan-temperature-lag-maps-and-animation/':
+    'Titan Temperature Lag Maps & Animation',
+  'https://science.nasa.gov/saturn/moons/hyperion/': 'Hyperion',
+  'https://science.nasa.gov/saturn/moons/iapetus/': 'Iapetus',
+  'https://science.nasa.gov/resource/iapetus-thermal-radiation-image/':
+    'Iapetus Thermal Radiation Image',
+  'https://science.nasa.gov/saturn/moons/phoebe/': 'Phoebe',
+  'https://science.nasa.gov/uranus/moons/miranda/': 'Miranda',
+  'https://ntrs.nasa.gov/citations/20230002125': 'The Uranian satellites as candidate ocean worlds',
+  'https://science.nasa.gov/uranus/moons/ariel/': 'Ariel',
+  'https://science.nasa.gov/uranus/moons/umbriel/': 'Umbriel',
+  'https://science.nasa.gov/uranus/moons/titania/': 'Titania',
+  'https://science.nasa.gov/uranus/moons/oberon/': 'Oberon',
+  'https://science.nasa.gov/neptune/moons/proteus/': 'Proteus',
+  'https://science.nasa.gov/neptune/moons/triton/': 'Triton',
+  'https://science.nasa.gov/neptune/moons/nereid/': 'Nereid',
+  'https://science.nasa.gov/dwarf-planets/pluto/moons/charon/': 'Charon',
+  'https://science.nasa.gov/dwarf-planets/pluto/moons/nix/': 'Nix',
+  'https://science.nasa.gov/blogs/new-horizons/2015/10/05/plutos-small-moons-nix-and-hydra/':
+    'Pluto’s Small Moons Nix and Hydra',
+  'https://science.nasa.gov/dwarf-planets/pluto/moons/hydra/': 'Hydra',
+  'https://science.nasa.gov/mission/galileo/galileo-science/': 'Galileo science results',
+  'https://www.nasa.gov/missions/pluto-paints-its-largest-moon-red/': 'How Pluto colors Charon’s pole',
+  'https://www.nasa.gov/missions/new-data-compare-contrast-plutos-icy-moons/':
+    'Comparing Pluto’s icy moons',
+}

@@ -1,0 +1,10 @@
+# Recreated by npm install and npm run build
+node_modules/
+dist/
+
+# Local working files
+.claude/
+.screenshots/
+.work/
+*.log
+.env*
